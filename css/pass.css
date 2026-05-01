@@ -1,0 +1,45 @@
+.password_container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password_container input {
+  flex: 1;
+}
+
+.password_toggle {
+  position: absolute;
+  right: 0.5rem;
+  background: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--card-border-radius-2);
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: var(--transition);
+}
+
+.password_toggle:hover {
+  background: var(--color-primary-variant);
+}
+
+.form_control.full_width {
+  width: 100%;
+}
+
+.form_control label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--color-white);
+}
+
+input[type="file"] {
+  width: 100%;
+  padding: 0.8rem 1.4rem;
+  background-color: var(--color-gray-900);
+  border-radius: var(--card-border-radius-2);
+  color: var(--color-white);
+  cursor: pointer;
+}
